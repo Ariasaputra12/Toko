@@ -1,0 +1,351 @@
+:root {
+  --primary: #b6895b;
+  --bg: rgb(2, 2, 2);
+}
+* {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  text-decoration: none;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: var(--bg);
+  color: #fff;
+  min-height: 2000px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.4rem 7%;
+  background-color: rgb(11, 10, 10);
+  border-bottom: 1px solid var(--primary);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+}
+
+.navbar .logo-navbar {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: rgb(255, 255, 255);
+  font-style: italic;
+}
+.navbar .logo-navbar span {
+  color: var(--primary);
+}
+
+.navbar .navbar-nav a {
+  color: #fff;
+  display: inline-block;
+  font-size:2.0rem;
+  margin: 0 1rem;
+}
+
+.navbar .navbar-nav a:hover {
+  color: var(--primary);
+}
+
+.navbar .navbar-nav a::after {
+  content: "";
+  display: block;
+  padding-bottom: 0.5rem;
+  border-bottom: 0.1rem solid var(--primary);
+  transform: scaleX(0);
+  transition: 0.2s linear;
+}
+
+.navbar .navbar-nav a:hover::after {
+  transform: scaleX(0.5);
+}
+
+.navbar .navbar-extra a {
+  color: #fff5f5;
+  margin: 0 0.5rem;
+}
+
+.navbar .navbar-extra a:hover {
+  color: var(--primary);
+}
+
+#hamburger-menu {
+  display: none;
+}
+
+/* hero section */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-image: url("img/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.hero::after {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 30%;
+  bottom: 0;
+  background: linear-gradient(
+    0deg,
+    rgb(210, 182, 144) 8%,
+    rgba(255, 255, 255, 0) 50%
+  );
+}
+
+.hero .content {
+  padding: 1.4rem 7%;
+  max-width: 60rem;
+}
+
+.hero .content h1 {
+  font-size: 4rem;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(1, 1, 3, 0.5);
+  line-height: 1.2;
+  overflow: hidden;
+
+  animation: mengetik 3.5s steps(29, end), blink-caret .75s step-end infinite;
+}
+
+.hero .content p {
+  font-size: 1.6rem;
+  margin-top: 1rem;
+  line-height: 1.4;
+  font-height: 100;
+  text-shadow: 1px 1px 3px rgba(1, 1, 3, 0.5);
+  mix-blend-mode: none;
+}
+
+.hero .content .cta {
+  margin-top: 1rem;
+  display: inline-block;
+  padding: 1rem 3rem;
+  font-size: 1.4rem;
+  color: #fff;
+  background-color: var(--primary);
+  border-radius: 0.5rem;
+  box-shadow: 1px 1px 3px rgba(235, 235, 238, 0.5);
+}
+.hero .content img {
+  position: relative;
+  display: flex;
+  top: -150px;
+  left: 600px;
+}
+
+
+/* Produk section */
+
+.produk{
+  height: 780px;
+  justify-content: center;
+  align-items: center;
+  background-image: url(img/bgprodul.jpg);
+  
+  background-size: cover;
+  position: relative;
+
+}
+
+.produk h2{
+  font-size: 3rem;
+  padding-top: 80px;
+  margin-bottom: 20px;
+  text-align: center;
+
+}
+.produk h3{
+  font-size: 2rem;
+  text-align: center;
+  
+}
+.produk .kategori{
+ 
+  display: flex;
+  justify-content: space-around;
+  
+ 
+
+ 
+}
+.produk .kategori img{
+  width: 259px;
+  height: 194px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+.produk .kategori button{
+  text-align: center;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px;
+  margin-left: 80px;
+
+}
+.produk .kategori .elektronic{
+  display: block;
+ 
+}
+.produk .kategori .fashion{
+  display: block;
+  margin: 2px;
+  
+
+}
+.Produk::after {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 10%;
+  bottom: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(243, 235, 226, ) 8%,
+    rgba(255, 255, 255, 0) 50%
+  );
+}
+
+
+/* Produk end */
+
+/* About Start*/
+.About {
+  padding-top: 9rem 7%;
+  height: 1000px;
+  justify-content: center;
+  align-items: center;
+  background-image: url(img/about.jpg);
+  background-size: cover;
+  color:black;
+
+}
+.About h2{
+  font-family: monospace;
+}
+.About h3{
+  margin-bottom: 10px;
+}
+
+
+.About span{
+  color: var(--primary);
+  
+}
+
+/* About end*/
+
+/* Contact Start*/
+.Contact{
+  height: 130px;
+  background-color: rgb(11, 10, 10);
+  text-align: center;
+
+}
+.Contact h3{
+  padding-top: 25px;
+}
+
+
+/* Contact end*/
+
+/* media queries */
+
+/* laptop */
+@media (max-width: 1366px) {
+  html {
+    font-size: 75%;
+  }
+}
+
+/* tablet */
+@media (max-width: 768px) {
+  html {
+    font-size: 62.5%;
+  }
+  #hamburger-menu {
+    display: inline-block;
+  }
+  .navbar .navbar-nav {
+    position: absolute;
+    top: 100%;
+    right: -100%;
+    background-color: white;
+    width: 30rem;
+    height: 100vh;
+    transition: 0.3s;
+  }
+  .navbar .navbar-nav.active {
+    right: 0;
+  }
+
+  .navbar .navbar-nav a {
+    color: var(--bg);
+    display: block;
+    margin: 1.5rem;
+    padding: 0.5rem;
+    font-size: 2rem;
+  }
+
+  .navbar .navbar-nav a::after {
+    transform-origin: 0 0;
+  }
+  .navbar .navbar-nav a:hover::after {
+    transform: scaleX(0.2);
+  }
+  .produk{
+    height: 760px;
+  }
+}
+
+/* handpone */
+@media (max-width: 500px) {
+  html {
+    font-size: 55%;
+  }
+  .hero  img {
+    width: 800px;
+    height: 300px;
+  }
+  .produk{
+    height: 1500px;
+  }
+  .produk .kategori  {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Animasi menfetik */
+@keyframes mengetik {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+/* Animasi kursor berkedip */
+@keyframes blink-caret {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: orange;
+  }
+}

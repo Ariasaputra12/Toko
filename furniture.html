@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture</title>
+    <style>
+                 body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color:rgb(214, 185, 185);
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+
+}
+
+h1 {
+  text-align: center;
+}
+
+.barang {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  
+ 
+  
+}
+
+.barang-item {
+  text-align: center;
+  margin: 0 20px; 
+  border: 2px solid #ccc; 
+  padding: 10px; 
+}
+
+.barang-item img {
+  width: 200px;
+  height: auto;
+}
+
+.barang-item p {
+  margin: 10px 0;
+}
+
+.harga {
+  font-weight: bold;
+  color: #FF5733; 
+}
+.container .home{
+  text-align: center;
+  margin-top: 40px;
+  
+ 
+}
+.container .home button{
+  background-color: yellowgreen
+}
+/* Media Query  */
+/* Handphone */
+@media only screen and (max-width: 600px) {
+  .barang {
+    flex-direction: column; 
+    align-items: center; 
+  }
+
+  .barang-item {
+    margin: 20px 0; 
+  }
+}
+/* Tablet */
+@media only screen and (max-width: 768px) {
+  .barang {
+    flex-direction: column; 
+    align-items: center; 
+  }
+
+  .barang-item {
+    margin: 20px 0; 
+  }
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Furniture</h1>
+        <div class="barang">
+          <div class="barang-item">
+            <img src="img/Furniture/meja.jpg" alt="meja">
+            <p>Meja</p>
+            <p class="harga">Rp. 85.000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Furniture/kursi.jpg" alt="Kursi">
+            <p>Kursi</p>
+            <p class="harga">Rp. 30.000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Furniture/Lemari.jpg" alt="Lemari">
+            <p>Lemari</p>
+            <p class="harga">Rp.76.000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Furniture/Kompor gas.jpg" alt="Kompor Gas">
+            <p>Kompor gas</p>
+            <p class="harga">210.0000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Furniture/rak_piring.jpg" alt="Rak Piring">
+            <p>Rak Piring</p>
+            <p class="harga">Rp.85.000</p>
+          </div>
+          
+        </div>
+        <div class="home">
+          <button>
+            <a href="index.html"> Kembali</a>
+          </button>
+        </div>
+      </div>
+</body>
+</html>

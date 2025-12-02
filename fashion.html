@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion</title>
+    <style>
+         body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color:rgb(99, 226, 248);
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+
+}
+
+h1 {
+  text-align: center;
+}
+
+.barang {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  
+ 
+  
+}
+
+.barang-item {
+  text-align: center;
+  margin: 0 20px; 
+  border: 2px solid #ccc; 
+  padding: 10px; 
+}
+
+.barang-item img {
+  width: 200px;
+  height: auto;
+}
+
+.barang-item p {
+  margin: 10px 0;
+}
+
+.harga {
+  font-weight: bold;
+  color: #FF5733; 
+}
+.container .home{
+  text-align: center;
+  margin-top: 40px;
+  
+ 
+}
+.container .home button{
+  background-color: yellowgreen
+}
+/* Media Query  */
+/* Handphone */
+@media only screen and (max-width: 600px) {
+  .barang {
+    flex-direction: column; 
+    align-items: center; 
+  }
+
+  .barang-item {
+    margin: 20px 0; 
+  }
+}
+/* Tablet */
+@media only screen and (max-width: 768px) {
+  .barang {
+    flex-direction: column; 
+    align-items: center; 
+  }
+
+  .barang-item {
+    margin: 20px 0; 
+  }
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Fashion</h1>
+        <div class="barang">
+          <div class="barang-item">
+            <img src="img/Fashion/jas.jpg" alt="jas hitam">
+            <p>Jas Hitam</p>
+            <p class="harga">Rp. 200.000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Fashion/Jaket.jpg" alt="Jaket">
+            <p>Jaket</p>
+            <p class="harga">Rp. 150.000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Fashion/Kemeja.jpg" alt="Kemeja">
+            <p>Kemeja</p>
+            <p class="harga">Rp.56.000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Fashion/kaos oblong.jpg" alt="Kaos Oblong">
+            <p>Kaos Blong</p>
+            <p class="harga">25.0000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Fashion/sweater.jpg" alt="sweater">
+            <p>sweater</p>
+            <p class="harga">Rp.85.000</p>
+          </div>
+          
+        </div>
+        <div class="home">
+          <button>
+            <a href="index.html"> Kembali</a>
+          </button>
+        </div>
+      </div>
+</body>
+</html>

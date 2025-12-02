@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food</title>
+    <STYle>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(221, 221, 106);
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+
+}
+
+h1 {
+  text-align: center;
+}
+
+.barang {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  
+ 
+  
+}
+
+.barang-item {
+  text-align: center;
+  margin: 0 20px; 
+  border: 2px solid #ccc; 
+  padding: 10px; 
+}
+
+.barang-item img {
+  width: 200px;
+  height: auto;
+}
+
+.barang-item p {
+  margin: 10px 0;
+}
+
+.harga {
+  font-weight: bold;
+  color: #FF5733; 
+}
+.container .home{
+  text-align: center;
+  margin-top: 40px;
+  
+ 
+}
+.container .home button{
+  background-color: rgb(157, 207, 56)
+}
+/* Media Query  */
+/* Handphone */
+@media only screen and (max-width: 600px) {
+  .barang {
+    flex-direction: column; 
+    align-items: center; 
+  }
+
+  .barang-item {
+    margin: 20px 0; 
+  }
+}
+/* Tablet */
+@media only screen and (max-width: 768px) {
+  .barang {
+    flex-direction: column; 
+    align-items: center; 
+  }
+
+  .barang-item {
+    margin: 20px 0; 
+  }
+}
+    </STYle>
+</head>
+<body>
+    <div class="container">
+        <h1>Makanan</h1>
+        <div class="barang">
+          <div class="barang-item">
+            <img src="img/Food/basreng.jpg" alt="Basreng">
+            <p>Basreng</p>
+            <p class="harga">Rp. 25.000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Food/dodol_garut.jpg" alt="Dodol Garut">
+            <p>Dodol Garut</p>
+            <p class="harga">Rp. 28.000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Food/Keripik_ubi.jpg" alt="Keripik Ubi">
+            <p>Keeripik Ubi</p>
+            <p class="harga">Rp.16.000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Food/buah_kering.jpg" alt="Buah Kering">
+            <p>Buah Kering</p>
+            <p class="harga">35.0000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Food/Kerupuk_jangek.jpg" alt="Keripik Jangek">
+            <p>Kerupuk_jangek</p>
+            <p class="harga">Rp.19.000</p>
+          </div>
+          
+        </div>
+        <div class="home">
+          <button>
+            <a href="index.html"> Kembali</a>
+          </button>
+        </div>
+      </div> 
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sport</title>
+    <style>
+                         body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color:rgb(180, 70, 70);
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+
+}
+
+h1 {
+  text-align: center;
+}
+
+.barang {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  
+ 
+  
+}
+
+.barang-item {
+  text-align: center;
+  margin: 0 20px; 
+  border: 2px solid #ccc; 
+  padding: 10px; 
+}
+
+.barang-item img {
+  width: 200px;
+  height: auto;
+}
+
+.barang-item p {
+  margin: 10px 0;
+}
+
+.harga {
+  font-weight: bold;
+  color: #FF5733; 
+}
+.container .home{
+  text-align: center;
+  margin-top: 40px;
+  
+ 
+}
+.container .home button{
+  background-color: yellowgreen
+}
+/* Media Query  */
+/* Handphone */
+@media only screen and (max-width: 600px) {
+  .barang {
+    flex-direction: column; 
+    align-items: center; 
+  }
+
+  .barang-item {
+    margin: 20px 0; 
+  }
+}
+/* Tablet */
+@media only screen and (max-width: 768px) {
+  .barang {
+    flex-direction: column; 
+    align-items: center; 
+  }
+
+  .barang-item {
+    margin: 20px 0; 
+  }
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Alat Olahraga</h1>
+        <div class="barang">
+          <div class="barang-item">
+            <img src="img/Sport/Sepatu_olahraga.jpg" alt="Sepatu joging">
+            <p>Sepatu Joging</p>
+            <p class="harga">Rp. 185.000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Sport/bola_futsal.jpg" alt="Bola futsal">
+            <p>Bola Futsal</p>
+            <p class="harga">Rp. 38.000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Sport/tongkat_golf.jpg" alt="Tongkat Golf">
+            <p>Tongkat Golf</p>
+            <p class="harga">Rp.226.000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Sport/Tongkat_estafet.jpg" alt="Tongkat Estafet">
+            <p>Tongkat Estafet</p>
+            <p class="harga">76.0000</p>
+          </div>
+          <div class="barang-item">
+            <img src="img/Sport/Raket _badminton.jpg" alt="Raket Badminton">
+            <p>Raket Badminton</p>
+            <p class="harga">Rp.120.000</p>
+          </div>
+          
+        </div>
+        <div class="home">
+          <button>
+            <a href="index.html"> Kembali</a>
+          </button>
+        </div>
+      </div>
+</body>
+</html>
